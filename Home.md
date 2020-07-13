@@ -1,4 +1,4 @@
-# Student Timeline
+![](https://i.imgur.com/iJr0MwU.png)
 
 Es una aplicación web para gestionar las observaciones de los estudiantes de la Facultad de ingeniería de la Universidad de Talca. Específicamente los estudiantes que han sido ayudantes en los módulos de cualquier carrera de la facultad.
 
@@ -10,4 +10,3 @@ que así puede ver en un solo lugar las experiencias pasadas y el rendimiento de
 ayudante. De esta forma se apoya y se proporciona toda la información disponible para la toma
 de decisiones.
 
-![](https://i.imgur.com/iJr0MwU.png)
