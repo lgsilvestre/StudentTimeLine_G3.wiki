@@ -26,4 +26,5 @@ reemplazando "correoelectronico@gmail.com" y "contrasena" por sus datos reales d
 **5.** Finalmente, con el comando "php artisan serve" en la linea de comandos de la carpeta del proyecto podrá correr el proyecto de manera local. Para poder acceder a la cuenta de administrador debe utilizar los siguientes datos:
 * usuario: reivaj_31@hotmail.com
 * contraseña: 12345678
+
 Estos son datos que se crean por default en la aplicación.
