@@ -9,3 +9,5 @@ reduciendo el tiempo utilizado en la búsqueda de estudiantes capacitados para s
 que así puede ver en un solo lugar las experiencias pasadas y el rendimiento del alumno como
 ayudante. De esta forma se apoya y se proporciona toda la información disponible para la toma
 de decisiones.
+
+![](https://i.imgur.com/iJr0MwU.png)
