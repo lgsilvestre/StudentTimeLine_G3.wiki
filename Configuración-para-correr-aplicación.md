@@ -1,6 +1,6 @@
 # Pasos instalación de manera local
 
-# Antes que nada se debe clonar el proyecto en el equipo en cuestión, luego de tener el proyecto descomprimido se deben seguir los siguientes pasos:
+## Lo primero que se debe realizar es  clonar el proyecto en el equipo en cuestión, luego de tener el proyecto descomprimido se deben seguir los siguientes pasos:
 
 **1.** Dentro de la carpeta de la aplicación abrir linea de comandos y escribir "Composer install"
 
@@ -23,7 +23,7 @@ reemplazando "correoelectronico@gmail.com" y "contrasena" por sus datos reales d
 * MAIL_FROM_NAME="${APP_NAME}"
                 
 **5.** Luego de tener las variables de entorno ingresadas debe dirigirse a su linea de comandos dentro del directorio del proyecto e ingresar el comando "php artisan key:generate"
-**4.** Posteriormente, se debe ingresar en la linea de comandos dentro de la carpeta del proyecto el comando "Composer dump-autload" para poder cargar los archivos de las migraciones, luego de esto asegurese de tener corriendo mysql en su dispositivo, y en la linea de comandos dentro de la carpeta del proyecto debe escribir el comando "php artisan migrate:fresh --seed" , el cual realizara la migración correspondiente de la base de datos junto con los datos semillas de esta.
+**4.** Posteriormente, se debe ingresar en la linea de comandos dentro de la carpeta del proyecto el comando "Composer dump-autload" para poder cargar los archivos de las migraciones, luego de esto asegúrese de tener corriendo mysql en su dispositivo, y en la linea de comandos dentro de la carpeta del proyecto debe escribir el comando "php artisan migrate:fresh --seed" , el cual realizara la migración correspondiente de la base de datos junto con los datos semillas de esta.
 
 **5.** Finalmente, con el comando "php artisan serve" en la linea de comandos de la carpeta del proyecto podrá correr el proyecto de manera local. Para poder acceder a la cuenta de administrador debe utilizar los siguientes datos:
 * usuario: reivaj_31@hotmail.com
