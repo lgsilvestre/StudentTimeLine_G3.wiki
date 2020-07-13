@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/iJr0MwU.png)
 
 
+
 Es una aplicación web para gestionar las observaciones de los estudiantes de la Facultad de ingeniería de la Universidad de Talca. Específicamente los estudiantes que han sido ayudantes en los módulos de cualquier carrera de la facultad.
 
 El principal objetivo es tener un resumen de desempeño de los ayudantes durante su carrera, y mantener la información
