@@ -1,5 +1,7 @@
 # Pasos instalación de manera local
 
+# Antes que nada se debe clonar el proyecto en el equipo en cuestión, luego de tener el proyecto descomprimido se deben seguir los siguientes pasos:
+
 **1.** Dentro de la carpeta de la aplicación abrir linea de comandos y escribir "Composer install"
 
 **2.** Debe tener instalado en su equipo MYSQL(si no lo tiene lo mas sencillo es instalar xampp en su equipo, el cual trae php, apache,mysql,phpmyadmin, etc), y crear una base de datos que se llame "StudentTimeLine" y dejarla vaciá, debe tener este nombre ya que es el que esta incluido en las variables de entorno del proyecto.
