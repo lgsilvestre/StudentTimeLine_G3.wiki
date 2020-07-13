@@ -1,6 +1,6 @@
 # Pasos instalación de manera local
 
-## Lo primero que se debe realizar es  clonar el proyecto en el equipo en cuestión, luego de tener el proyecto descomprimido se deben seguir los siguientes pasos:
+### Lo primero que se debe realizar es  clonar el proyecto en el equipo en cuestión, luego de tener el proyecto descomprimido se deben seguir los siguientes pasos:
 
 **1.** Dentro de la carpeta de la aplicación abrir linea de comandos y escribir "Composer install"
 
