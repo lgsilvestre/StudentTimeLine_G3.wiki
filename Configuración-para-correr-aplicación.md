@@ -3,8 +3,9 @@
 **1.** Dentro de la carpeta de la aplicación abrir linea de comandos y escribir "Composer install"
 
 **2.** Se debe generar un archivo .env el cual se puede generar realizando una copia del archivo .env.example, luego de tener el archivo creado, se debe completar con las variables del entorno que correrá la aplicación, las cuales son las variables de la Base de datos:
-                * DB_USERNAME=nombre de usuario para acceder a la base de datos en MYSQL
-                * DB_PASSWORD=Contraseña del usuario para acceder a la base de datos en MYSQL
+
+* DB_USERNAME=nombre de usuario para acceder a la base de datos en MYSQL
+* DB_PASSWORD=Contraseña del usuario para acceder a la base de datos en MYSQL
 Opcionalmente, si desea utilizar el recuperar contraseña por correo electrónico debe ingresar las variables de entorno de un email, lo mas sencillo es hacerlo con un correo gmail, para ello debe tener un gmail que tenga activado la opción de que aplicaciones externas puedan acceder al correo, esta configuración debe realizarla desde su gmail en el apartado de seguridad de su cuenta. Luego de hacerlo debe ingresar las siguientes datos en el .env
 reemplazando "correoelectronico@gmail.com" y "contrasena" por sus datos reales de su correo electronico.
                 * MAIL_MAILER=smtp
